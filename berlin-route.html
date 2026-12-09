@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Берлін під дощем: маршрут для двох</title>
+<meta name="claude:search" content="Ілюстрована роуд-мапа одноденного маршруту по центру Берліна для двох людей з бюджетом до 80 євро. Схематична карта з п'яти зупинок, у кожній картці малюнок, час, ціна, що подивитися і що можна пропустити. Нагадує туристичний путівник або покроковий план прогулянки.">
+<style>
+  :root{--ink:#1d2330;--mut:#5b6475;--bg:#f3f1ec;--card:#fff;--acc:#d6402f;--ok:#1f8a5b;--line:#d9d5cb}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:26px;margin:8px 0 4px}
+  .sub{color:var(--mut);margin:0 0 18px}
+  .map{background:var(--card);border-radius:16px;padding:10px;border:1px solid var(--line)}
+  .map svg{width:100%;height:auto;display:block}
+  .note{font-size:13px;color:var(--mut);margin:8px 4px 0}
+  .budget{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 8px}
+  .budget div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .budget b{display:block;font-size:19px}
+  .budget span{font-size:12px;color:var(--mut)}
+  .walk{display:flex;align-items:center;gap:10px;margin:0 0 0 22px;padding:10px 0 10px 18px;border-left:3px dashed #b9b4a6;color:var(--mut);font-size:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0}
+  .card svg.pic{width:100%;height:auto;display:block}
+  .body{padding:14px 16px 16px}
+  .head{display:flex;gap:10px;align-items:center}
+  .num{flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center}
+  .head h2{font-size:19px;margin:0;line-height:1.2}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+  .tag{font-size:12.5px;padding:3px 9px;border-radius:99px;background:#eceae3}
+  .tag.free{background:#d9f1e4;color:#14633f;font-weight:600}
+  .body h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:12px 0 4px}
+  .body ul{margin:0;padding-left:20px}
+  .skip li::marker{color:var(--acc)}
+  .see li::marker{color:var(--ok)}
+  a{color:#1b5fc1}
+  .links{margin-top:12px;font-size:14px;display:flex;gap:14px;flex-wrap:wrap}
+  .tips{background:#fff7e0;border:1px solid #ecd9a0;border-radius:14px;padding:12px 16px;margin-top:20px;font-size:14.5px}
+  .tips b{display:block;margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Берлін під дощем ☔</h1>
+  <p class="sub">Маршрут на день для вас з Веронікою: майже все в приміщенні, між зупинками 5-15 хв пішки, бюджет до 80 €.</p>
+
+  <div class="map">
+    <svg viewBox="0 0 700 330" role="img" aria-label="Схема маршруту">
+      <rect width="700" height="330" rx="12" fill="#eef3ee"/>
+      <!-- park -->
+      <rect x="300" y="60" width="170" height="70" rx="30" fill="#cfe5cf"/>
+      <text x="385" y="100" font-size="12" text-anchor="middle" fill="#4d7a52">Тіргартен</text>
+      <!-- river -->
+      <path d="M0 300 C150 270 300 310 480 270 S650 250 700 230" stroke="#bcd7ee" stroke-width="16" fill="none"/>
+      <text x="600" y="296" font-size="12" fill="#5d8bb3">річка Шпрее</text>
+      <!-- streets -->
+      <path d="M40 200 L660 200" stroke="#e1dccf" stroke-width="10"/>
+      <text x="370" y="189" font-size="11" fill="#9a9482" text-anchor="middle">Unter den Linden</text>
+      <!-- route -->
+      <path id="route" d="M70 250 L190 215 L300 175 L400 160 L560 200" stroke="#d6402f" stroke-width="5" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+      <g font-family="system-ui,sans-serif" font-weight="700" font-size="15" text-anchor="middle">
+        <g transform="translate(70,250)"><circle r="16" fill="#d6402f"/><text y="5" fill="#fff">1</text></g>
+        <g transform="translate(190,215)"><circle r="16" fill="#d6402f"/><text y="5" fill="#fff">2</text></g>
+        <g transform="translate(300,175)"><circle r="16" fill="#d6402f"/><text y="5" fill="#fff">3</text></g>
+        <g transform="translate(400,160)"><circle r="16" fill="#d6402f"/><text y="5" fill="#fff">4</text></g>
+        <g transform="translate(560,200)"><circle r="16" fill="#d6402f"/><text y="5" fill="#fff">5</text></g>
+      </g>
+      <g font-size="12.5" fill="#1d2330" font-family="system-ui,sans-serif">
+        <text x="70" y="285" text-anchor="middle">Топографія терору</text>
+        <text x="190" y="248" text-anchor="middle">Музей шпигунства</text>
+        <text x="300" y="148" text-anchor="middle">Меморіал</text>
+        <text x="400" y="138" text-anchor="middle">Бранденбурзькі ворота</text>
+        <text x="560" y="233" text-anchor="middle">Жандарменмаркт</text>
+      </g>
+      <g font-size="11.5" fill="#d6402f" font-family="system-ui,sans-serif" text-anchor="middle">
+        <text x="115" y="226">7 хв</text>
+        <text x="240" y="186">10 хв</text>
+        <text x="345" y="158">5 хв</text>
+        <text x="490" y="168">15 хв</text>
+      </g>
+    </svg>
+  </div>
+  <p class="note">Схема не в масштабі. Це загальна орієнтація: що за чим іде і скільки йти.</p>
+
+  <div class="budget">
+    <div><b>~38 €</b><span>музей шпигунства на двох (дешевше зі знижкою)</span></div>
+    <div><b>0 €</b><span>всі інші зупинки</span></div>
+    <div><b>~40 €</b><span>залишається на їжу й глювайн</span></div>
+  </div>
+
+  <!-- STOP 1 -->
+  <article class="card">
+    <svg class="pic" viewBox="0 0 700 220" role="img" aria-label="Ілюстрація: виставка просто неба біля фрагмента стіни">
+      <rect width="700" height="220" fill="#8d97a6"/>
+      <g stroke="#cfd6df" stroke-width="1.4" opacity=".7">
+        <path d="M60 0l-14 220M140 0l-14 220M220 0l-14 220M300 0l-14 220M380 0l-14 220M460 0l-14 220M540 0l-14 220M620 0l-14 220"/>
+      </g>
+      <rect x="0" y="150" width="700" height="70" fill="#6b7280"/>
+      <!-- wall remnant -->
+      <path d="M40 150 L40 70 L90 60 L130 80 L190 55 L260 75 L300 60 L300 150Z" fill="#b8a99a" stroke="#7d6f61" stroke-width="3"/>
+      <path d="M70 150v-40M110 150v-50M160 150v-60M220 150v-55M260 150v-50" stroke="#7d6f61" stroke-width="2"/>
+      <!-- panels -->
+      <g fill="#f4f1ea" stroke="#3a4150" stroke-width="2">
+        <rect x="360" y="85" width="70" height="60"/><rect x="450" y="85" width="70" height="60"/><rect x="540" y="85" width="70" height="60"/>
+      </g>
+      <g stroke="#3a4150" stroke-width="3"><path d="M372 105h46M372 118h36M462 105h46M462 118h30M552 105h46M552 118h40"/></g>
+      <text x="350" y="205" font-size="14" fill="#fff" text-anchor="middle" font-family="system-ui">Руїни, стіна і довга виставка з фото та документів</text>
+    </svg>
+    <div class="body">
+      <div class="head"><div class="num">1</div><h2>Топографія терору (Topography of Terror)</h2></div>
+      <div class="tags"><span class="tag free">Безкоштовно</span><span class="tag">⏱ 1-1,5 год</span><span class="tag">Метро/S-Bahn: Potsdamer Platz</span></div>
+      <h3>Чому зупинитись</h3>
+      <ul class="see">
+        <li>Це місце колишніх штаб-квартир гестапо й СС. Тут розбираються, як працювала система терору, а не просто показують експонати.</li>
+        <li>Є ділянка справжньої Берлінської стіни, що збереглася поруч.</li>
+        <li>Головна виставка в закритому павільйоні, тож дощ не заважає.</li>
+      </ul>
+      <h3>Можна пропустити</h3>
+      <ul class="skip"><li>Підвальні «руїни камер» на вулиці: під дощем дивитися не варто. Не читайте кожну табличку, бери ключове.</li></ul>
+      <div class="links"><a href="https://www.google.com/maps/search/Topography+of+Terror+Berlin" target="_blank" rel="noopener">📍 на карті</a><a href="https://www.google.com/search?tbm=isch&q=Topography+of+Terror+Berlin" target="_blank" rel="noopener">📷 фото</a></div>
+    </div>
+  </article>
+
+  <div class="walk">🚶 ~7 хв пішки (близько 500 м) на Leipziger Platz</div>
+
+  <!-- STOP 2 -->
+  <article class="card">
+    <svg class="pic" viewBox="0 0 700 220" role="img" aria-label="Ілюстрація: темна зала з лазерними променями">
+      <rect width="700" height="220" fill="#12151c"/>
+      <g stroke="#ff3b30" stroke-width="2" opacity=".85">
+        <path d="M0 30L700 120M0 90L700 40M0 170L700 70M0 200L700 190M120 0L420 220M300 0L600 220"/>
+      </g>
+      <g transform="translate(350,110)">
+        <circle r="46" fill="none" stroke="#e8e8e8" stroke-width="3"/>
+        <circle r="18" fill="#e8e8e8"/><circle r="8" fill="#12151c"/>
+      </g>
+      <g fill="#e8e8e8"><rect x="40" y="130" width="70" height="60" opacity=".15"/><rect x="590" y="40" width="70" height="60" opacity=".15"/></g>
+      <text x="350" y="208" font-size="14" fill="#fff" text-anchor="middle" font-family="system-ui">Лазерний лабіринт, шифри, підслуховування</text>
+    </svg>
+    <div class="body">
+      <div class="head"><div class="num">2</div><h2>Німецький музей шпигунства (Deutsches Spionagemuseum)</h2></div>
+      <div class="tags"><span class="tag">≈ 18-19 € / особа</span><span class="tag">≈ 12-13 € зі знижкою*</span><span class="tag">⏱ 1,5-2 год</span><span class="tag">Leipziger Platz 9</span></div>
+      <h3>Чому зупинитись</h3>
+      <ul class="see">
+        <li>Це те, що радили Вероніці: інтерактивна експозиція про холодну війну та шпигунів.</li>
+        <li>Можна самим пройти лазерний лабіринт і спробувати шифрування.</li>
+        <li>Музей повністю в приміщенні й добре переживає дощ.</li>
+      </ul>
+      <h3>Можна пропустити</h3>
+      <ul class="skip"><li>Сувенірну крамницю. Усі інтерактиви варто спробувати, а ось довгі відеоекрани можна пройти швидше.</li></ul>
+      <p style="font-size:13px;color:var(--mut);margin:10px 0 0">*Знижка зазвичай для студентів, візьміть квитки. Ціни орієнтовні, звірте на сайті музею.</p>
+      <div class="links"><a href="https://www.google.com/maps/search/Deutsches+Spionagemuseum+Berlin" target="_blank" rel="noopener">📍 на карті</a><a href="https://www.google.com/search?tbm=isch&q=Deutsches+Spionagemuseum+Berlin" target="_blank" rel="noopener">📷 фото</a></div>
+    </div>
+  </article>
+
+  <div class="walk">🚶 ~10 хв пішки (близько 700 м) на північ</div>
+
+  <!-- STOP 3 -->
+  <article class="card">
+    <svg class="pic" viewBox="0 0 700 220" role="img" aria-label="Ілюстрація: поле бетонних стел різної висоти">
+      <rect width="700" height="220" fill="#9aa3ae"/>
+      <g fill="#6d747d">
+        <rect x="40" y="110" width="50" height="110"/><rect x="110" y="80" width="50" height="140"/><rect x="180" y="125" width="50" height="95"/>
+        <rect x="250" y="60" width="50" height="160"/><rect x="320" y="100" width="50" height="120"/><rect x="390" y="45" width="50" height="175"/>
+        <rect x="460" y="90" width="50" height="130"/><rect x="530" y="120" width="50" height="100"/><rect x="600" y="70" width="50" height="150"/>
+      </g>
+      <g fill="#8b929b"><rect x="40" y="110" width="12" height="110"/><rect x="250" y="60" width="12" height="160"/><rect x="390" y="45" width="12" height="175"/><rect x="600" y="70" width="12" height="150"/></g>
+      <text x="350" y="30" font-size="14" fill="#fff" text-anchor="middle" font-family="system-ui">2711 бетонних стел</text>
+    </svg>
+    <div class="body">
+      <div class="head"><div class="num">3</div><h2>Меморіал жертвам Голокосту та підземний центр</h2></div>
+      <div class="tags"><span class="tag free">Безкоштовно</span><span class="tag">⏱ 30-45 хв</span><span class="tag">Cora-Berliner-Straße 1</span></div>
+      <h3>Чому зупинитись</h3>
+      <ul class="see">
+        <li>Поле зі стелами цікаво пройти: висота змінюється, і ви ніби опускаєтесь вглиб.</li>
+        <li>Підземний інформаційний центр безкоштовний і сухий, там історії конкретних людей.</li>
+      </ul>
+      <h3>Можна пропустити</h3>
+      <ul class="skip"><li>Якщо немає сил на ще одну важку тему, достатньо пройти полем стел і не заходити в центр. Перед центром може бути черга на перевірку.</li></ul>
+      <div class="links"><a href="https://www.google.com/maps/search/Memorial+to+the+Murdered+Jews+of+Europe+Berlin" target="_blank" rel="noopener">📍 на карті</a><a href="https://www.google.com/search?tbm=isch&q=Holocaust+Memorial+Berlin" target="_blank" rel="noopener">📷 фото</a></div>
+    </div>
+  </article>
+
+  <div class="walk">🚶 ~5 хв пішки (близько 300 м)</div>
+
+  <!-- STOP 4 -->
+  <article class="card">
+    <svg class="pic" viewBox="0 0 700 220" role="img" aria-label="Ілюстрація: Бранденбурзькі ворота з квадригою">
+      <rect width="700" height="220" fill="#b7c2d0"/>
+      <g stroke="#e8edf3" stroke-width="1.5" opacity=".6"><path d="M50 0l-10 220M130 0l-10 220M210 0l-10 220M290 0l-10 220M370 0l-10 220M450 0l-10 220M530 0l-10 220M610 0l-10 220"/></g>
+      <rect x="0" y="190" width="700" height="30" fill="#7e8794"/>
+      <g fill="#e3dccb" stroke="#8c836f" stroke-width="2">
+        <rect x="150" y="90" width="400" height="22"/>
+        <rect x="165" y="112" width="30" height="78"/><rect x="225" y="112" width="30" height="78"/><rect x="285" y="112" width="30" height="78"/>
+        <rect x="385" y="112" width="30" height="78"/><rect x="445" y="112" width="30" height="78"/><rect x="505" y="112" width="30" height="78"/>
+        <rect x="150" y="72" width="400" height="18"/>
+      </g>
+      <g fill="#4f6b52"><rect x="310" y="40" width="80" height="32" rx="6"/><circle cx="326" cy="36" r="8"/><circle cx="350" cy="30" r="8"/><circle cx="374" cy="36" r="8"/></g>
+      <text x="350" y="214" font-size="13" fill="#fff" text-anchor="middle" font-family="system-ui">Символ Берліна, квадрига на вершині</text>
+    </svg>
+    <div class="body">
+      <div class="head"><div class="num">4</div><h2>Бранденбурзькі ворота</h2></div>
+      <div class="tags"><span class="tag free">Безкоштовно</span><span class="tag">⏱ 10-15 хв</span></div>
+      <h3>Чому зупинитись</h3>
+      <ul class="see"><li>Це головний кадр Берліна, а відразу за воротами починається Unter den Linden.</li></ul>
+      <h3>Можна пропустити</h3>
+      <ul class="skip"><li>Довго стояти під дощем. Зробіть фото й ідіть далі.</li><li>Рейхстаг: купол безкоштовний, але на нього треба реєструватись заздалегідь, тож «з вулиці» не вийде.</li></ul>
+      <div class="links"><a href="https://www.google.com/maps/search/Brandenburg+Gate+Berlin" target="_blank" rel="noopener">📍 на карті</a><a href="https://www.google.com/search?tbm=isch&q=Brandenburg+Gate+Berlin" target="_blank" rel="noopener">📷 фото</a></div>
+    </div>
+  </article>
+
+  <div class="walk">🚶 ~15 хв пішки по Unter den Linden (або кілька зупинок транспортом, якщо сильний дощ)</div>
+
+  <!-- STOP 5 -->
+  <article class="card">
+    <svg class="pic" viewBox="0 0 700 220" role="img" aria-label="Ілюстрація: площа з двома куполами та різдвяний ринок">
+      <rect width="700" height="220" fill="#1c2540"/>
+      <g fill="#e9dfc7" stroke="#a59a7f" stroke-width="2">
+        <rect x="120" y="100" width="130" height="90"/><rect x="450" y="100" width="130" height="90"/><rect x="250" y="115" width="200" height="75"/>
+        <path d="M130 100a55 55 0 0 1 110 0z"/><path d="M460 100a55 55 0 0 1 110 0z"/>
+      </g>
+      <g fill="#c9573d"><rect x="270" y="165" width="40" height="25"/><rect x="330" y="165" width="40" height="25"/><rect x="390" y="165" width="40" height="25"/></g>
+      <g fill="#ffd45a"><circle cx="40" cy="30" r="3"/><circle cx="200" cy="20" r="3"/><circle cx="350" cy="35" r="3"/><circle cx="520" cy="18" r="3"/><circle cx="660" cy="40" r="3"/><circle cx="290" cy="150" r="3"/><circle cx="350" cy="150" r="3"/><circle cx="410" cy="150" r="3"/></g>
+      <rect x="0" y="190" width="700" height="30" fill="#0f1527"/>
+      <text x="350" y="212" font-size="13" fill="#ffd45a" text-anchor="middle" font-family="system-ui">Вечірні вогні, глювайн, ярмарок</text>
+    </svg>
+    <div class="body">
+      <div class="head"><div class="num">5</div><h2>Жандарменмаркт: різдвяний ринок</h2></div>
+      <div class="tags"><span class="tag">вхід ≈ 2-3 € / особа*</span><span class="tag">⏱ 1,5 год і вечеря</span><span class="tag">Метро: Stadtmitte / Französische Straße</span></div>
+      <h3>Чому зупинитись</h3>
+      <ul class="see"><li>Найгарніша площа Берліна з двома куполами, а в грудні там ринок зі смаколиками й вогнями. Увечері це виглядає найкраще.</li><li>Там можна повечеряти й випити глювайн у межах решти бюджету.</li></ul>
+      <h3>Можна пропустити</h3>
+      <ul class="skip"><li>Тільки якщо стомились: схожі ринки є поруч з вашим вокзалом.</li></ul>
+      <p style="font-size:13px;color:var(--mut);margin:10px 0 0">*Цей ринок зазвичай платний на вході, ціну й години перевірте на місці або на сайті.</p>
+      <div class="links"><a href="https://www.google.com/maps/search/Gendarmenmarkt+Christmas+Market+Berlin" target="_blank" rel="noopener">📍 на карті</a><a href="https://www.google.com/search?tbm=isch&q=Gendarmenmarkt+Christmas+Market" target="_blank" rel="noopener">📷 фото</a></div>
+    </div>
+  </article>
+
+  <div class="tips">
+    <b>Прикидка по часу й гроші</b>
+    Початок о ~11:00, до 16:30 встигаєте зупинки 1-4, далі ринок і вечеря. До 23:00 лишається запас, тож вокзал не наближається. Таке ж з бюджетом: музей ≈ 38 €, ринок ≈ 5 €, лишається ~35-40 € на їжу.
+    <br><br>
+    <b>Про ілюстрації</b>
+    Це намальовані схеми, а не реальні фото: у цьому середовищі я не можу завантажувати світлини з інтернету. Реальні кадри відкриваються за посиланнями «📷 фото» в кожній картці. Усі ціни й години орієнтовні.
+  </div>
+</div>
+</body>
+</html>
